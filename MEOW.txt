@@ -57,7 +57,9 @@ find / -perm -u=s 2>/dev/null (suid bittel ellatott dolgokat ir ki)
 /usr/sbin/exim4
 /usr/sbin/pppd
 /usr/share/codium/chrome-sandbox
+'me
 
+'ow
 uj gepen ezek suidbitesek
 
 ha talalunk olyat ami ebbe nincs a masik gepen akkor erdekesseg lehet
